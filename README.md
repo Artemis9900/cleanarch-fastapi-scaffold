@@ -1,4 +1,4 @@
-# fastclean（独立重写版）
+# cleanarch-fastapi-scaffold（独立重写版）
 
 基于上游仓库 [Amirrdoustdar/fastclean](https://github.com/Amirrdoustdar/fastclean)（MIT）描述用途的独立最小实现：命令行生成采用清洁架构分层的 FastAPI 项目骨架。
 
